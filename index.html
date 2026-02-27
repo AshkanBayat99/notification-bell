@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>notification-bell</title>
+  </head>
+  <body
+    class="h-screen bg-bg-body font-[sans-serif] flex items-center justify-center p-5"
+  >
+    <section class="w-[100%] max-w-100">
+      <div class="text-center mb-10">
+        <h1 class="text-text-white font-bold text-[32px]">Notification Bell</h1>
+        <p class="text-text-gray">Click the bell to see notifications</p>
+      </div>
+      <div class="relative">
+        <button
+          id="btn"
+          class="m-[0_auto] relative w-12.5 h-12.5 border-none bg-bg-button rounded-xl cursor-pointer flex items-center justify-center shadow-[0_2px_8px_#0000004d] transition-all duration-200 hover-btn"
+        >
+          <i class="fa-solid fa-bell text-text-icon text-2xl"></i>
+          <span
+            id="number-btn"
+            class="badge absolute -top-1 -right-1 bg-bg-red text-[white] text-xs font-bold rounded-[10px] min-w-5 text-center"
+            >3</span
+          >
+        </button>
+      </div>
+    </section>
+    <div class="relative">
+      <section
+        id="dropdown"
+        class="absolute right-1.25 top-25 w-[320px] bg-bg-notif-items rounded-xl shadow-[0_8px_24px_#00000066] transition-all duration-300 ease-[ease] notif-items"
+      >
+        <div
+          class="py-4 px-5 border-b border-b-border-items flex justify-between items-center"
+        >
+          <h3 class="text-text-white text-[18px]">Notifications</h3>
+          <button
+            id="markRead"
+            class="bg-none border-none text-text-blue text-[14px] font-semibold cursor-pointer py-1 px-2 rounded-md transition-all duration-[0.2s] hover:bg-bg-hover"
+          >
+            Mark all as read
+          </button>
+        </div>
+
+        <div id="notificationsList" class="max-h-100 overflow-y-auto">
+          <div id="item1" class="div-main-items hover:bg-[#334155] border-blue">
+            <div class="block">
+              <p class="p1-items">New message received</p>
+              <p class="p2-items">2 minutes ago</p>
+            </div>
+          </div>
+          <div id="item2" class="div-main-items hover:bg-[#334155] border-blue">
+            <div class="block">
+              <p class="p1-items">You have a new follower</p>
+              <p class="p2-items">1 hour ago</p>
+            </div>
+          </div>
+          <div id="item3" class="div-main-items hover:bg-[#334155] border-blue">
+            <div class="block">
+              <p class="p1-items">Order shipped</p>
+              <p class="p2-items">3 hours ago</p>
+            </div>
+          </div>
+          <div class="div-main-item-last hover:bg-[#334155]">
+            <div class="block">
+              <p class="p1-items">Payment received</p>
+              <p class="p2-items">Yesterday</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
